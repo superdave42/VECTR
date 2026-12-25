@@ -1,16 +1,16 @@
 # VECTR
 
-A free music visualizer for Windows. 34 effects, drawn live from whatever your PC is playing.
+A free music visualizer for Windows. 40 effects, drawn live from whatever your PC is playing.
 
 ![Arc Storm: lightning bursts from a carbon core](img/storm.jpg)
 
-**[Download VECTR 1.0.0](https://github.com/superdave42/VECTR/releases/latest)**
+**[Download VECTR 1.1.0](https://github.com/superdave42/VECTR/releases/latest)**
 
 > **Flashing lights.** VECTR shows fast flashes and moving patterns. They can trigger seizures in people with photosensitive epilepsy.
 
 ## Start
 
-1. Download `VECTR-1.0.0.zip` from the release page and unzip it.
+1. Download `VECTR-1.1.0.zip` from the release page and unzip it.
 2. Open `VECTR.exe`. There is nothing to install and it needs no admin rights.
 3. Play music in any app. Press the right arrow for the next effect, F for full screen and H for all keys.
 
@@ -18,8 +18,11 @@ Windows may show "Windows protected your PC", because VECTR has no paid signatur
 
 ## What you get
 
-- 34 effects in nine categories: lightning, carbon hexagons, light cycles, strings, spectrum displays, worlds, a light show and more
-- 77 presets, three skins and your own colors
+- 40 effects in eleven categories: lightning, carbon hexagons, light cycles, strings, spectrum displays, worlds, a light show, studio meters and more
+- Desktop overlay: VECTR see-through on your desktop while you work, or as live wallpaper
+- Plays Milkdrop `.milk` presets, and brings ten new ones
+- Studio meters: VU, true peak, loudness in LUFS, spectrum, phase
+- 144 presets, three skins and your own colors
 - Every slider can follow the volume, bass, low mids, mids, highs or beat
 - A meter that shows the delay from sound to screen
 - A user guide with every control, inside the zip
@@ -28,6 +31,7 @@ Windows may show "Windows protected your PC", because VECTR has no paid signatur
 |---|---|
 | ![Light Cycles](img/cycles.jpg) | ![Hex Towers](img/towers.jpg) |
 | ![Harmonic Strings](img/strings.jpg) | ![Night Protocol](img/nightrain.jpg) |
+| ![Control Room: studio meters](img/room.jpg) | ![Desktop overlay over a stand-in desktop](img/overlay.jpg) |
 
 ## What you need
 

@@ -1,8 +1,27 @@
 VECTR - CHANGELOG
 Built by SD
 
+v1.1.0 (2026-12-24)  Studio meters, desktop overlay and Milkdrop presets
+- New category STUDIO with five effects: VU and Peak, Loudness, Spectrum Analyzer, Stereo Scope and Control Room (all four on one desk).
+- Three looks for all of them, on the switch Look (key W): analog rack hardware, hologram, and a flat studio display. Skin colors, or green / amber / red.
+- The numbers are real measurements: needles with true VU movement, peak and true peak with clip lights, loudness in LUFS after ITU-R BS.1770 and EBU R128, 31 third-octave bands, phase and balance.
+- Meter bar: peak level, loudness, phase and spectrum on top of any effect (key M). Position, look, colors, size and opacity are in the left panel.
+- Key L starts a new loudness measurement.
+- 17 new presets.
+- Desktop overlay (key O): VECTR see-through on your desktop while you work. On top of all windows with clicks going through, as live wallpaper behind the icons, or only while you are away from the keyboard.
+- The overlay is a strip with any effect along an edge of the screen, or just the meter bar, on one screen or on all of them.
+- Icon beside the clock with a menu for overlay, effect, preset, brightness, place, shape and screen. Closing the window keeps the overlay running; Exit VECTR ends it.
+- Hotkeys that work in every program: Ctrl+Alt+V overlay, Ctrl+Alt+N next effect, Ctrl+Alt+P next preset, Ctrl+Alt+C show or hide VECTR. All four can be changed.
+- Start with Windows, off by default.
+- New category MILKDROP: VECTR plays .milk preset files, the classic music visuals. Open a folder or a file, or drop either onto the window.
+- Ten new presets made for VECTR: Beast Core, Claw Storm, Ember Tunnel, Hex Reactor, Liquid Metal, Night Run, Plasma Heart, Shockwave, Smoke and Steel, Voltage.
+- Colors: the preset's own, or tinted to your skin. Picture lines from 540 to 2160, plus brightness, saturation, crossfade and reaction to the music.
+- Search by name, Previous, Random and Next (Page Up, X, Page Down). Presets change only when you say so, with a smooth crossfade.
+- A preset that uses a missing picture or has a mistake in it says so in the panel.
+- One slow frame no longer raises the sound-to-screen delay for the next half minute.
+
 v1.0.0 (2026-12-24)  First release
-- 34 effects in nine categories, 77 presets, three skins.
+- 34 effects in nine categories, 117 presets, three skins.
 - New user guide with every control of every effect: VECTR-user-guide.pdf.
 - Key W now also switches Motion in Arc Storm and Pattern in Forged Flow.
 - Game controller support is removed. Everything works with mouse and keyboard.
