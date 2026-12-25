@@ -1,0 +1,68 @@
+VECTR - CHANGELOG
+Built by SD
+
+v1.0.0 (2026-12-24)  First release
+- 34 effects in nine categories, 77 presets, three skins.
+- New user guide with every control of every effect: VECTR-user-guide.pdf.
+- Key W now also switches Motion in Arc Storm and Pattern in Forged Flow.
+- Game controller support is removed. Everything works with mouse and keyboard.
+
+v0.7.0 (2026-12-24)  Start animation
+- Lightning welds VECTR out of forged carbon hexagons, one letter on each big hit of the sound. On the smaller hits the plates flip over like a machine transforming.
+- At seven seconds the bass drops and the logo locks in, then the wall breaks open onto the visual. It follows the skin and colors.
+- Or choose your own sound: VECTR finds its hits and times the lightning and the flash to them.
+- Any key, click or controller button skips it. Key I plays it again.
+- New settings: With sound, Silent or Off, and a volume.
+
+v0.6.0 (2026-12-24)  The PULSAR-X visuals, rebuilt
+- New category SPECTRUM: Reactor Ring, Spectral Range (ridge lines, mesh, solid, dots), Phosphor Scope (trace, Lissajous, 3D attractor, circle) and LED Wall.
+- New category WORLDS: Grid Horizon (sunset, night, eclipse; mountains, city, sea), Galaxy Drift (nebula, black hole), Warp Drive and Menger Reactor Hall (Menger, organic, machine).
+- New category LIGHT SHOW: Laser Stage, Liquid Chrome, Aurora Fjord, Plasma Core and Cymatics.
+- New category FEEDBACK: one effect with sixteen motion styles. It can change style by itself every 16, 32 or 64 beats.
+- 45 new presets. Key W steps through the first selector of each new effect.
+- Hold the left mouse button to push the liquid metal or wipe the sand.
+- VECTR now hears left and right separately. Phosphor Scope and FEEDBACK use it.
+- The effect list folds by category, so it stays short.
+
+v0.5.0 (2026-12-24)  Strings
+- New category STRINGS: Harmonic Strings, Sound Harp, Silk Ribbons, String Helix and String Halo.
+- Every string listens to its own slice of the sound and swings in real overtones, in 3D.
+- Selectors: Look (Light, Beads, Pulses, Braided), Shape (three per effect), Motion (Flow, Plucked, Waveform, All), Notes, Color spread and Flow speed.
+- Hold the left mouse button to pull the strings. Let go and they spring back. The right stick does the same on a controller.
+- Silk between the strings, a mirror floor, depth blur and overtones are adjustable. Key W switches the look. Twelve new presets.
+
+v0.4.0 (2026-12-24)  GRID
+- New category GRID: Light Cycles and Night Protocol.
+- Light Cycles: up to eight bikes race and turn on the beat. The music shapes the light walls behind them.
+- Selectors: Camera (Director and seven fixed views), Director cuts, Light walls, Arena (Grid, Hexagon), Speed, Contact (Shatter, Phase through), Bike colors and Bike (Light cycle, VECTR).
+- Night Protocol: a wet road at night with a glowing center line, two towers and a skyline that shows the spectrum. Selectors: Camera, Spectrum, City, Weather, Riders.
+- Key W, or B and the D-pad on a controller, switches the camera in both. Eight new presets.
+
+v0.3.1 (2026-12-24)  On the beat
+- Beat flashes in every effect now land on the beat. A faster detector reads the raw sound, and once the beat is steady VECTR predicts the next one.
+- New selector "Beat flash": Predicted or Detected, under Speed and delay.
+- Tempo Tunnel gates now allow for the screen delay, and for the speaker delay if you measured it.
+
+v0.3.0 (2026-12-24)  HEX
+- New category HEX: Hex Lattice, Hex Towers, Carbon Armor, Hex Storm, Hex Tunnel, Hex Shield and Forged Flow.
+- Mode selectors: Pattern (Rings, Spectrum, Ripple, Scatter), Surface (Weave, Forged, Mixed, Metal) and Light (Edges, Faces, Both).
+- New category FLIGHT: Tempo Tunnel, a twisting and looping flight with six wall styles (Carbon, Rings, Equalizer, Plasma, Tech, Chrome).
+- VECTR now detects the tempo. In Tempo mode you pass one light gate on every beat.
+- Key W, or B and the D-pad on a controller, switches the wall style.
+- Lightning can run along the hexagon edges. Four new hex presets.
+
+v0.2.0 (2026-12-24)  Arc Storm 2
+- Mode selectors: Motion (Music-driven, Violent, Flowing), Bolts (Bundle, Fine, Heavy) and Layout (Balanced, Bass side).
+- Bolts can stretch across the whole screen, carry fine woven strands and erupt on the beat.
+- New 3D reactor core in forged carbon and metal, and a carbon hex wall with a shock ring on every beat.
+- Deeper colors, wider glow and thicker haze. Second color is adjustable.
+- Your v0.1 Arc Storm settings are kept as the preset "My v0-1 settings".
+
+v0.1.0 (2026-12-24)  Milestone 1 preview
+- Native Windows engine: C++ and Direct3D 11, HDR light, low-delay display path.
+- ARC FX: Arc Storm, Tesla Coil, Jacob's Ladder, Plasma Globe and Switchyard 550 kV.
+- Every effect is tunable. Any control can follow the volume, bass, mids, highs or beat. Presets can be saved.
+- Sound to screen delay meter with a live breakdown, plus a microphone test for speaker delay.
+- Just-in-time frames: each picture starts as late as is safe, so it shows newer sound.
+- Mouse and game controller steer the arcs and the camera.
+- Skins: BeastMode, SD and VOLT.
