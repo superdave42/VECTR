@@ -1,6 +1,18 @@
 VECTR - CHANGELOG
 Built by SD
 
+v1.2.0 (2026-12-26)  Canyon Run and Proton Storm
+- New category SPACE with two effects.
+- Canyon Run: a low flight through an armored canyon at the speed of the music. Heavy gunships fire on the beat, the rim fires back on snares, drones overtake you and burst on strong hits, and on the drop your shot bursts a floating core.
+- Four cameras (key W): chase, cockpit, cinematic with cuts on the bar, and free flight. Hold the left mouse button to steer.
+- Four walls (panels, equalizer, data, carbon), four skies (overcast daylight, deep space, storm, dusk) and three armors (white, graphite, gunmetal).
+- Proton Storm: energy beams wound from strands and lightning. Four versions (key W): gate beam, whip streams you aim with the mouse, wild gate, and collision.
+- Four ways to fire: with the music, charge and fire, beat shots, steady. Sliders for width, strands, whipping, twist, roughness, lightning and more.
+- Two craft to choose from: the heavy Gunship and the sleek, color-blocked Lancer.
+- Two beam styles: Plasma whip, a smooth rope of light that lashes out on the beat with hexagon rings riding along it, and Strands, jagged and wound.
+- Beam colors: your skin, with the threads in its second color, or ember and violet.
+- 15 new presets.
+
 v1.1.1 (2026-12-26)  Hide everything
 - Key H: full screen with nothing but the visual. Panels, meter bar, delay meter, messages and mouse pointer are all hidden. H, Tab or Esc brings everything back the way it was.
 - The list of keys moved from H to F1.
