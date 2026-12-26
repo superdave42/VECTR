@@ -1,6 +1,10 @@
 VECTR - CHANGELOG
 Built by SD
 
+v1.1.1 (2026-12-26)  Hide everything
+- Key H: full screen with nothing but the visual. Panels, meter bar, delay meter, messages and mouse pointer are all hidden. H, Tab or Esc brings everything back the way it was.
+- The list of keys moved from H to F1.
+
 v1.1.0 (2026-12-24)  Studio meters, desktop overlay and Milkdrop presets
 - New category STUDIO with five effects: VU and Peak, Loudness, Spectrum Analyzer, Stereo Scope and Control Room (all four on one desk).
 - Three looks for all of them, on the switch Look (key W): analog rack hardware, hologram, and a flat studio display. Skin colors, or green / amber / red.

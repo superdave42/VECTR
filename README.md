@@ -4,15 +4,15 @@ A free music visualizer for Windows. 40 effects, drawn live from whatever your P
 
 ![Arc Storm: lightning bursts from a carbon core](img/storm.jpg)
 
-**[Download VECTR 1.1.0](https://github.com/superdave42/VECTR/releases/latest)**
+**[Download VECTR 1.1.1](https://github.com/superdave42/VECTR/releases/latest)**
 
 > **Flashing lights.** VECTR shows fast flashes and moving patterns. They can trigger seizures in people with photosensitive epilepsy.
 
 ## Start
 
-1. Download `VECTR-1.1.0.zip` from the release page and unzip it.
+1. Download `VECTR-1.1.1.zip` from the release page and unzip it.
 2. Open `VECTR.exe`. There is nothing to install and it needs no admin rights.
-3. Play music in any app. Press the right arrow for the next effect, F for full screen and H for all keys.
+3. Play music in any app. Press the right arrow for the next effect, H to hide everything but the visual, and F1 for all keys.
 
 Windows may show "Windows protected your PC", because VECTR has no paid signature. Choose **More info**, then **Run anyway**. The release page lists the SHA-256 checksum of the zip.
 
